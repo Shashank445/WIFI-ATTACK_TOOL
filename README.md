@@ -142,16 +142,7 @@ In Windows PowerShell, this tool provides insights and educational examples on c
 - **Wi-Fi Scanning**: View the available Wi-Fi networks around you.
 - **Attack Simulations**: Learn how attacks like Deauthentication and Evil Twin work (educational only).
 - **Defense Tips**: Understand how to protect your network against common attacks.
-
----
-
-## 🌐 Connect with Me
-
-Follow me on Instagram or support my work by buying me a coffee!
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/dannyk_739)
-
-
+  
 ---
 
 ## 📖 Tutorials
